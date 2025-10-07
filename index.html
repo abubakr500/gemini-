@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 class="title">AI Chat</h1>
+    </div>
+
+
+    <div id="chat" class="chat-container" aria-live="polite" aria-label="Chat tarixi"></div>
+
+    <div id="typing" class="typing-indicator" aria-live="polite">AI yozmoqda...</div>
+
+
+    <div class="input-container">
+      <input
+        type="text"
+        class="aiprompt"
+        placeholder="Savolingizni yozing..."
+        autocomplete="on"
+        aria-label="Savolingiz"
+      />
+      <button id="sendBtn" class="send-btn" title="Yuborish">&#10148;</button>
+    </div>
+
+    <div class="toolbar">
+      <button id="newChatBtn" class="pill">+ Yangi chat</button>
+      <button id="clearHistoryBtn" class="pill danger">Tarixni tozalash</button>
+    </div>
+  </div>
+
+  <script src="js.js"></script>
+</body>
+</html>
